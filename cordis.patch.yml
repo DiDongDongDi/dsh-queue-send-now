@@ -1,0 +1,4 @@
+# dsh-queue-send-now: immediate send for one queued message.
+- insert:
+    - id: queue-send-now
+      name: dsh-queue-send-now
